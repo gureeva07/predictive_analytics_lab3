@@ -1,0 +1,29 @@
+# данные
+numpy>=1.26
+pandas>=2.1
+pyarrow>=14.0         
+scipy>=1.11           
+
+# графики
+matplotlib>=3.8
+seaborn>=0.13
+
+# ts
+statsmodels>=0.14      
+
+# ml
+scikit-learn>=1.4     
+lightgbm>=4.3        
+
+# классификация ts
+aeon>=1.0             
+# sktime>=0.30        
+
+# интерпретация
+shap>=0.45
+
+# база
+jupyter>=1.0
+ipykernel>=6.29
+
+
